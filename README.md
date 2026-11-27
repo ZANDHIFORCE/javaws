@@ -26,7 +26,7 @@
 
 | 문제 | 키워드 | 코드 |
 | --- | --- | --- |
-| [2667 단지번호붙이기](https://www.acmicpc.net/problem/2667) | BFS | [코드](BOJ/p2667/Solution.java) |
+| [2667 단지번호붙이기](https://www.acmicpc.net/problem/2667) | BFS | [코드](BOJ/p2667/Solution.java) · [2026-11 풀이](BOJ/2026-11/b2667/Main.java) |
 
 ### Gold V
 
@@ -55,7 +55,7 @@
 | [4485 녹색 옷 입은 애가 젤다지?](https://www.acmicpc.net/problem/4485) | 다익스트라 | [코드](BOJ/p4485/Main.java) |
 | [5427 불](https://www.acmicpc.net/problem/5427) | BFS | [코드](BOJ/p5427/Main.java) |
 | [6593 상범 빌딩](https://www.acmicpc.net/problem/6593) | BFS, 3차원 탐색 | [코드](BOJ/2026-11/b6593/Main.java) |
-| [15686 치킨 배달](https://www.acmicpc.net/problem/15686) | 조합 | [코드](BOJ/p15686/Solution.java) |
+| [15686 치킨 배달](https://www.acmicpc.net/problem/15686) | 조합 | [코드](BOJ/p15686/Solution.java) · [2026-11 풀이](BOJ/2026-11/b15686/Main.java) |
 | [17281 ⚾](https://www.acmicpc.net/problem/17281) | 순열, 시뮬레이션 | [코드](BOJ/p17281/Main.java) |
 | [17471 게리맨더링](https://www.acmicpc.net/problem/17471) | 부분집합, BFS | [코드](BOJ/p17471/Solution.java) |
 | [17490 일감호에 다리 놓기](https://www.acmicpc.net/problem/17490) | 분리 집합 | [코드](SWEA/p17490/Solution.java) · [입력 1](SWEA/p17490/test_input1.txt) · [입력 2](SWEA/p17490/test_input2.txt) |
