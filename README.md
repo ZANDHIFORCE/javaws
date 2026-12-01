@@ -39,6 +39,7 @@
 | 문제 | 키워드 | 코드 |
 | --- | --- | --- |
 | [1600 말이 되고픈 원숭이](https://www.acmicpc.net/problem/1600) | BFS, 3차원 방문 | [BFS](BOJ/p1600/bfsMain.java) · [DFS 연습](BOJ/p1600/Solution.java) · [2026-11 풀이](BOJ/2026-11/b1600/Main.java) |
+| [2206 벽 부수고 이동하기](https://www.acmicpc.net/problem/2206) | BFS, 벽 파괴 상태 | [코드](BOJ/2026-11/b2206/Main.java) |
 
 ### Gold II
 
@@ -50,7 +51,6 @@
 
 | 문제 | 키워드 | 코드 |
 | --- | --- | --- |
-| [2206 벽 부수고 이동하기](https://www.acmicpc.net/problem/2206) | BFS, 벽 파괴 상태 | [코드](BOJ/2026-11/b2206/Main.java) |
 | [2636 치즈](https://www.acmicpc.net/problem/2636) | BFS, 시뮬레이션 | [코드](BOJ/p2636/Solution.java) |
 | [4485 녹색 옷 입은 애가 젤다지?](https://www.acmicpc.net/problem/4485) | 다익스트라 | [코드](BOJ/p4485/Main.java) |
 | [5427 불](https://www.acmicpc.net/problem/5427) | BFS | [코드](BOJ/p5427/Main.java) |
@@ -62,7 +62,7 @@
 
 > 17490번은 백준 문제이며, 기존 풀이 경로 `SWEA/p17490/`는 유지합니다.
 
-난이도 출처: solved.ac의 [2667 Silver I](https://solved.ac/problems/level/10?page=2), [2447 Gold V](https://solved.ac/problems/level/11?page=2), [1600 Gold III](https://solved.ac/problems/level/13?page=1), [3109 Gold II](https://solved.ac/problems/level/14?page=3).
+난이도 출처: solved.ac의 [2667 Silver I](https://solved.ac/problems/level/10?page=2), [2447 Gold V](https://solved.ac/problems/level/11?page=2), [1600 Gold III](https://solved.ac/problems/level/13?page=1), [3109 Gold II](https://solved.ac/problems/level/14?page=3), [2206 Gold III](https://solved.ac/problems/level/13?direction=asc&page=2&sort=level).
 
 ## SWEA
 
