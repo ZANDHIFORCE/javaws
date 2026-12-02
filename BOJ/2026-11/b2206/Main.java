@@ -38,6 +38,7 @@ public class Main {
 
 	}
 	public static int bfs(int bi, int bj, int bb, int btime) {
+		// 남은 벽 파괴 횟수에 따라 방문 상태를 구분한다.
 		boolean[][][] visited = new boolean[bb+1][N][M];
 		Queue<int[]> queue = new ArrayDeque<>(); 
 		queue.add(new int[] {bi,bj,bb,btime});
