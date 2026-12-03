@@ -82,6 +82,7 @@ public class Main {
 				br.readLine();
 			}
 			
+			// 각 칸을 한 번씩 방문하며 가장 빠른 탈출 경로를 찾는다.
 			Queue<int[]> queue = new ArrayDeque<>();
 			//k,i,j,time
 			queue.add(new int[] {sk,si,sj,0});
