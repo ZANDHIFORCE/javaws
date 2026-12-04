@@ -62,6 +62,7 @@ public class Main {
 		//종료조건
 		if(level==M) {
 			//3. 최소거리는 걍 M번 비교해서 최소거리로 하지 뭐
+			// 선택한 치킨집을 기준으로 각 집의 최소 거리를 합산한다.
 			int totalLen=0;
 			for(int normal : nList) {
 				//일반 집 하나씩
