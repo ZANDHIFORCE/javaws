@@ -46,6 +46,7 @@ public class Main {
 		}
 		
 		//3. 오름차순 정렬
+		// 각 단지의 집 수를 오름차순으로 정렬한다.
 		Collections.sort(hList);
 		
 		StringBuilder sb = new StringBuilder();
