@@ -56,6 +56,7 @@ public class Main {
 	}
 	
 	public static void bfs(int bi, int bj, int bk) {
+		// 남은 말 이동 횟수별로 방문 여부를 따로 기록한다.
 		boolean[][][] kVisited = new boolean[bk+1][H][W];
 		
 		Queue<int[]> queue = new ArrayDeque<>();
