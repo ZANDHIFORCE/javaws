@@ -8,6 +8,7 @@ import java.util.StringTokenizer;
 public class Solution {
 	public static int n;
 	public static int m;
+	// 오른쪽 위, 오른쪽, 오른쪽 아래 순서로 탐색한다.
 	public static int[][] directions = {{-1,1},{0,1},{1,1}};
 	public static void main(String[] args) throws IOException {
 		// TODO Auto-generated method stub
