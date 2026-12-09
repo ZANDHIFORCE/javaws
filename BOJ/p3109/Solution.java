@@ -11,7 +11,6 @@ public class Solution {
 	// 오른쪽 위, 오른쪽, 오른쪽 아래 순서로 탐색한다.
 	public static int[][] directions = {{-1,1},{0,1},{1,1}};
 	public static void main(String[] args) throws IOException {
-		// TODO Auto-generated method stub
 		BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
 		StringTokenizer st = new StringTokenizer(br.readLine());
 		
