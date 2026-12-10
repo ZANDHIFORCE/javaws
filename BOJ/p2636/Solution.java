@@ -28,7 +28,7 @@ public class Solution {
 
 		int pastCheeze = 0;
 		while(countCheeze!=0) {
-			//유독성 체크..! 유독성은 2로 하자! 0,0에서 시작!!
+			// (0, 0)에서 닿는 바깥 공기를 2로 표시한다.
 			boolean[][] visteidDanger = new boolean[n][m];
 			Queue<Integer> queue = new LinkedList<>();
 			queue.add(z(0,0));
