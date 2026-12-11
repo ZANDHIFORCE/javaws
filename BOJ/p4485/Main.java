@@ -57,6 +57,7 @@ public class Main {
 				int cj = temp[1];
 				int value = temp[2];
 				
+				// 이미 더 짧은 경로를 찾은 항목은 건너뛴다.
 				if(dist[ci][cj]<value) {
 					continue;
 				}
