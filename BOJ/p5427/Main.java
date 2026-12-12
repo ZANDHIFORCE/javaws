@@ -15,7 +15,6 @@ public class Main {
 	public static int[][] map;
 	public static int[][] drts = {{-1,0},{0,1},{1,0},{0,-1}};
 	public static void main(String[] args) throws NumberFormatException, IOException {
-		// TODO Auto-generated method stub
 		//0. 입력
 		BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
 		int T = Integer.parseInt(br.readLine());
