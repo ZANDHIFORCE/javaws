@@ -60,6 +60,7 @@ public class Solution{
 			
 			Queue<int[]> queue = new ArrayDeque<>();
 			//True팀 False팀 선별
+			// 두 선거구 모두 비어 있지 않도록 대표 구역을 하나씩 찾는다.
 			int tIdx=-1;
 			int fIdx=-1;
 			for(int i=0;i<N;i++) {
