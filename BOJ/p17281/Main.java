@@ -40,7 +40,6 @@ public class Main {
 				for(int i=4;i<9;i++) {
 					sqs[i] = p[i-1];
 				}
-				//System.out.println(Arrays.toString(sqs));
 				for(int e=0;e<E;e++) {
 					//2. 아웃이 세번나오면 끝..!
 					int outCount = 0;
