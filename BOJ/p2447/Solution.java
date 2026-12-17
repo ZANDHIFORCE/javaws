@@ -35,6 +35,7 @@ public class Solution {
 					int ssj = sj+j*mul;
 					int eei = ssi+mul;
 					int eej = ssj+mul;
+					// 가운데 블록은 빈칸으로 채운다.
 					int ccheck  = 1;
 					if(i==1 && j==1)
 						ccheck=0;
