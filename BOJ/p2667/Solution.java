@@ -52,6 +52,7 @@ public class Solution {
 
 						}
 					}
+					// 단지 크기를 최소 힙에 넣어 오름차순으로 출력한다.
 					pq.add(value);
 				}
 			}
