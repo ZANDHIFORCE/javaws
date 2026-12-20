@@ -28,6 +28,7 @@ public class bfsMain{
 				MAP[i][j] = Integer.parseInt(st.nextToken());
 			}
 		}
+		// 같은 칸도 남은 말 이동 횟수에 따라 방문 상태를 구분한다.
 		VISITED = new boolean[K+1][N][M];
 		
 		//bfs
