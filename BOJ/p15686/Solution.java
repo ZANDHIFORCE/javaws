@@ -84,6 +84,7 @@ public class Solution {
 //			sumMin = Math.min(hSum, sumMin);
 //		}
 		
+		// 선택한 치킨집까지의 최소 거리를 집마다 합산한다.
 		int answer = Integer.MAX_VALUE;
 		for(int[] combiArr:combi) {
 			int sum=0;
